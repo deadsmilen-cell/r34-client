@@ -21,7 +21,6 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.asPaddingValues
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.rememberCoroutineScope
 
 enum class Tab { SEARCH, SETTINGS, PROFILE }
 
