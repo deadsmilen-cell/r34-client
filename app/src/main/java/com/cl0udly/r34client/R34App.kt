@@ -6,6 +6,8 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.Card
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Slider
@@ -33,11 +35,12 @@ fun R34App() {
     var mediaRows by remember { mutableIntStateOf(4) }
     val context = LocalContext.current
     val safeInsets = WindowInsets.safeDrawing
-    Column(
-        Modifier
-            .fillMaxSize()
-            .padding(safeInsets.asPaddingValues())
-    ) {
+    MaterialTheme(colorScheme = darkColorScheme()) {
+        Column(
+            Modifier
+                .fillMaxSize()
+                .padding(safeInsets.asPaddingValues())
+        ) {
         Row(
             Modifier.fillMaxWidth().padding(8.dp),
             horizontalArrangement = Arrangement.SpaceBetween
@@ -83,6 +86,7 @@ fun R34App() {
                 }
             )
             Tab.PROFILE -> ProfileScreen()
+        }
         }
     }
 }
