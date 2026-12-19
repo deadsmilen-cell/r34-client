@@ -19,8 +19,9 @@ jobs:
           cd /usr/local/lib/android/sdk
           curl -sSL -o cmdtools.zip https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
           unzip -q cmdtools.zip
-          yes | cmdline-tools/bin/sdkmanager --licenses > /dev/null
-          cmdline-tools/bin/sdkmanager "platform-tools" "platforms;android-36" "build-tools;36.0.0" > /dev/null
+          mv cmdline-tools latest
+          yes | latest/bin/sdkmanager --licenses > /dev/null
+          latest/bin/sdkmanager "platform-tools" "platforms;android-36" "build-tools;36.0.0" > /dev/null
         env:
           ANDROID_HOME: /usr/local/lib/android/sdk
       - run: ./gradlew assembleDebug --no-daemon -Pandroid.aapt2FromMavenOverride=/usr/local/lib/android/sdk/build-tools/36.0.0/aapt2
