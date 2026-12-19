@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">rule34 client</string>
+    <string name="search_title">Поиск</string>
+    <string name="settings_title">Настройки</string>
+    <string name="profile_title">Профиль</string>
+    <string name="search_hint">Запрос (теги через пробел)</string>
+    <string name="exclude_hint">Исключить теги (через пробел)</string>
+    <string name="find_button">Найти</string>
+    <string name="load_more">Загрузить ещё</string>
+    <string name="api_key_hint">API ключ</string>
+    <string name="user_id_hint">ID пользователя</string>
+    <string name="media_rows_label">Медиа в строке</string>
+    <string name="open_account_page">Открыть страницу аккаунта</string>
+    <string name="open_profile_page">Открыть страницу профиля</string>
+</resources>
